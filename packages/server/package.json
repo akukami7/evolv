@@ -1,0 +1,39 @@
+{
+  "name": "@evolv/server",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Evolv server runtime and request handling",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./dev": {
+      "types": "./dist/dev.d.ts",
+      "import": "./dist/dev.js"
+    },
+    "./prod": {
+      "types": "./dist/prod.d.ts",
+      "import": "./dist/prod.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@evolv/core": "file:../core",
+    "@evolv/router": "file:../router"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "jsdom": "^28.1.0",
+    "typescript": "^5.4.5",
+    "vitest": "^1.6.1"
+  }
+}

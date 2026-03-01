@@ -1,0 +1,50 @@
+{
+  "/": {
+    "js": [
+      "/assets/route_3660315a-DE2zZKjA.js"
+    ],
+    "css": []
+  },
+  "/about": {
+    "js": [
+      "/assets/route_78557c87-BVBiHVO-.js"
+    ],
+    "css": []
+  },
+  "/heavy": {
+    "js": [
+      "/assets/route_27031eb8-CEHP3ZFy.js"
+    ],
+    "css": []
+  },
+  "/login": {
+    "js": [
+      "/assets/route_6d8321dd-CEHP3ZFy.js"
+    ],
+    "css": []
+  },
+  "/profile": {
+    "js": [
+      "/assets/route_cd4cc4f7-CEHP3ZFy.js"
+    ],
+    "css": []
+  },
+  "/rewritten": {
+    "js": [
+      "/assets/route_ebf9d42c-CEHP3ZFy.js"
+    ],
+    "css": []
+  },
+  "/static": {
+    "js": [
+      "/assets/route_ca403bba-CEHP3ZFy.js"
+    ],
+    "css": []
+  },
+  "/blog/:slug": {
+    "js": [
+      "/assets/route_59d1c49f-CEHP3ZFy.js"
+    ],
+    "css": []
+  }
+}

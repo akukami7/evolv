@@ -1,0 +1,1 @@
+{"version":3,"file":"island-context.d.ts","sourceRoot":"","sources":["../src/island-context.ts"],"names":[],"mappings":"AACA,OAAO,KAAK,EAAE,gBAAgB,EAAE,cAAc,EAAE,MAAM,aAAa,CAAC;AAEpE;;;GAGG;AACH,eAAO,MAAM,sBAAsB,gDAA6C,CAAC;AAEjF;;GAEG;AACH,wBAAgB,kBAAkB,IAAI,cAAc,GAAG,IAAI,CAE1D;AAED;;GAEG;AACH,wBAAgB,cAAc,CAAC,QAAQ,EAAE,cAAc,GAAG,IAAI,EAAE,GAAG,EAAE,gBAAgB,GAAG,IAAI,CAI3F"}

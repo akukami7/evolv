@@ -1,0 +1,35 @@
+{
+  "name": "@evolv/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Evolv CLI - command line interface",
+  "bin": {
+    "evolv": "./dist/bin.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@evolv/build": "file:../build",
+    "@evolv/core": "file:../core",
+    "@evolv/server": "file:../server",
+    "cac": "^6.7.14",
+    "picocolors": "^1.0.0",
+    "vite": "^5.4.21"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5"
+  }
+}

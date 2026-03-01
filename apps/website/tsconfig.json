@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+        "jsx": "react-jsx",
+        "esModuleInterop": true,
+        "moduleResolution": "Bundler",
+        "module": "ESNext",
+        "target": "ESNext",
+        "types": [
+            "vite/client"
+        ]
+    },
+    "include": [
+        "app/**/*",
+        "evolv.config.js"
+    ]
+}

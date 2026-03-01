@@ -1,0 +1,24 @@
+{
+  "name": "@evolv/example-basic-react",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "evolv dev",
+    "build": "evolv build",
+    "start": "evolv start"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@evolv/cli": "file:../../packages/cli",
+    "@evolv/react": "file:../../packages/adapter-react",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.4.5",
+    "vite-node": "^1.6.1"
+  }
+}

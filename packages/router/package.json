@@ -1,0 +1,30 @@
+{
+  "name": "@evolv/router",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Evolv file-system router",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./client": {
+      "types": "./dist/client.d.ts",
+      "import": "./dist/client.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@evolv/core": "file:../core"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

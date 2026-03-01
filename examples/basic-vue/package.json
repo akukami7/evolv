@@ -1,0 +1,22 @@
+{
+    "name": "basic-vue",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "evolv dev",
+        "build": "evolv build",
+        "start": "evolv start"
+    },
+    "dependencies": {
+        "@evolv/core": "workspace:*",
+        "@evolv/vue": "workspace:*",
+        "vue": "^3.0.0",
+        "@vue/server-renderer": "^3.0.0"
+    },
+    "devDependencies": {
+        "@evolv/cli": "workspace:*",
+        "@evolv/build": "workspace:*",
+        "@vitejs/plugin-vue": "^5.0.0",
+        "typescript": "^5.0.0"
+    }
+}

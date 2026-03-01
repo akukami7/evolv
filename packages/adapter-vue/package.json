@@ -1,0 +1,21 @@
+{
+    "name": "@evolv/vue",
+    "version": "0.1.0",
+    "type": "module",
+    "exports": {
+        ".": "./src/index.ts",
+        "./server": "./src/server.ts",
+        "./client": "./src/client.ts",
+        "./island": "./src/island.ts"
+    },
+    "peerDependencies": {
+        "vue": "^3.0.0",
+        "@vue/server-renderer": "^3.0.0"
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "vue": "^3.0.0",
+        "@vue/server-renderer": "^3.0.0",
+        "@types/node": "^20.0.0"
+    }
+}

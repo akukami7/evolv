@@ -1,0 +1,28 @@
+{
+    "$schema": "https://unpkg.com/@changesets/config@3.0.0/schema.json",
+    "changelog": "@changesets/cli/changelog",
+    "commit": false,
+    "fixed": [
+        [
+            "@evolv/core",
+            "@evolv/server",
+            "@evolv/client",
+            "@evolv/router",
+            "@evolv/build",
+            "@evolv/cli",
+            "@evolv/react",
+            "@evolv/vue",
+            "@evolv/svelte",
+            "create-evolv-app"
+        ]
+    ],
+    "linked": [],
+    "access": "public",
+    "baseBranch": "main",
+    "updateInternalDependencies": "patch",
+    "ignore": [
+        "@evolv/example-*",
+        "@evolv/website",
+        "edge-worker"
+    ]
+}

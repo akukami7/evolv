@@ -1,0 +1,20 @@
+{
+    "name": "edge-worker",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "evolv build",
+        "dev": "wrangler dev"
+    },
+    "dependencies": {
+        "@evolv/core": "workspace:*",
+        "@evolv/server": "workspace:*",
+        "@evolv/react": "workspace:*",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1"
+    },
+    "devDependencies": {
+        "@evolv/build": "workspace:*",
+        "wrangler": "^3.0.0"
+    }
+}

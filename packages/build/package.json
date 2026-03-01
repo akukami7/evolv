@@ -1,0 +1,31 @@
+{
+  "name": "@evolv/build",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Evolv build system and bundler integration",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@evolv/core": "file:../core",
+    "@evolv/router": "file:../router",
+    "vite": "^5.4.21"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5",
+    "vitest": "^1.5.0"
+  }
+}

@@ -1,0 +1,25 @@
+name: Bug Report
+description: Create a report to help us improve Evolv
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of what the bug is.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Steps or a repository to reproduce the issue.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Evolv Version
+      description: Which version of Evolv are you using?
+    validations:
+      required: true

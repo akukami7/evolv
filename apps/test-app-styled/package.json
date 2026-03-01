@@ -1,0 +1,22 @@
+{
+  "name": "apps/test-app-styled",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "evolv dev",
+    "build": "evolv build",
+    "start": "evolv start"
+  },
+  "dependencies": {
+    "@evolv/core": "workspace:*",
+    "@evolv/cli": "workspace:*",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "@evolv/react": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}

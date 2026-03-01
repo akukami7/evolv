@@ -1,0 +1,57 @@
+name: Smoke Test
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v3
+        with:
+          version: 9
+          
+      - name: Install Monorepo Dependencies
+        run: pnpm install
+        
+      - name: Build create-evolv-app
+        run: pnpm --filter create-evolv-app build
+        
+      - name: Create Test App
+        run: node packages/create-evolv-app/dist/cli.js apps/test-smoke-app --template basic-react --pkg-manager pnpm
+        
+      - name: Install App Dependencies
+        working-directory: ./apps/test-smoke-app
+        run: pnpm install
+        
+      - name: Dev Server Check
+        working-directory: ./apps/test-smoke-app
+        run: |
+          pnpm dev &
+          PID=$!
+          sleep 5
+          for i in {1..5}; do curl -sSf http://localhost:3000/api/hello && break || sleep 2; done
+          kill $PID
+          
+      - name: Build App
+        working-directory: ./apps/test-smoke-app
+        run: pnpm build
+        
+      - name: Start Server Check
+        working-directory: ./apps/test-smoke-app
+        run: |
+          pnpm start &
+          PID=$!
+          sleep 5
+          for i in {1..5}; do curl -sSf http://localhost:3000/api/hello && break || sleep 2; done
+          kill $PID

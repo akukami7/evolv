@@ -1,0 +1,9 @@
+node_modules
+.env
+.env.*
+!.env.example
+
+my-app/
+my-new-app/
+new-app/
+

@@ -1,0 +1,21 @@
+{
+    "name": "basic-svelte",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "evolv dev",
+        "build": "evolv build",
+        "start": "evolv start"
+    },
+    "dependencies": {
+        "@evolv/core": "workspace:*",
+        "@evolv/svelte": "workspace:*",
+        "svelte": "^4.0.0"
+    },
+    "devDependencies": {
+        "@evolv/cli": "workspace:*",
+        "@evolv/build": "workspace:*",
+        "@sveltejs/vite-plugin-svelte": "^3.0.0",
+        "typescript": "^5.0.0"
+    }
+}

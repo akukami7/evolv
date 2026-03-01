@@ -1,0 +1,50 @@
+{
+  "assets/route_3660315a-DUa4B_Wv.js": {
+    "size": 968,
+    "routes": [
+      "/"
+    ]
+  },
+  "assets/route_78557c87-BLjA332n.js": {
+    "size": 7540,
+    "routes": [
+      "/about"
+    ]
+  },
+  "assets/route_27031eb8-BAC-fAdt.js": {
+    "size": 38,
+    "routes": [
+      "/heavy"
+    ]
+  },
+  "assets/route_6d8321dd-BAC-fAdt.js": {
+    "size": 38,
+    "routes": [
+      "/login"
+    ]
+  },
+  "assets/route_cd4cc4f7-BAC-fAdt.js": {
+    "size": 38,
+    "routes": [
+      "/profile"
+    ]
+  },
+  "assets/route_ebf9d42c-BAC-fAdt.js": {
+    "size": 38,
+    "routes": [
+      "/rewritten"
+    ]
+  },
+  "assets/route_ca403bba-BAC-fAdt.js": {
+    "size": 38,
+    "routes": [
+      "/static"
+    ]
+  },
+  "assets/route_59d1c49f-BAC-fAdt.js": {
+    "size": 38,
+    "routes": [
+      "/blog/:slug"
+    ]
+  }
+}

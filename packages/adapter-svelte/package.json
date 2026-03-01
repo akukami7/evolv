@@ -1,0 +1,17 @@
+{
+    "name": "@evolv/svelte",
+    "version": "0.1.0",
+    "type": "module",
+    "exports": {
+        ".": "./src/index.ts",
+        "./server": "./src/server.ts",
+        "./client": "./src/client.ts",
+        "./island": "./src/island.ts"
+    },
+    "peerDependencies": {
+        "svelte": "^4.0.0 || ^5.0.0"
+    },
+    "dependencies": {
+        "@evolv/core": "workspace:*"
+    }
+}

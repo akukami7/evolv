@@ -1,0 +1,36 @@
+{
+  "name": "@evolv/monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Evolv - Universal Web Framework (monorepo)",
+  "workspaces": [
+    "packages/*",
+    "examples/*"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "pnpm -r --if-present run build",
+    "dev": "npm run dev -w @evolv/example-basic-react",
+    "start": "npm run start -w @evolv/example-basic-react",
+    "dev:all": "npm run dev --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "bench": "node scripts/bench/http-bench.mjs http://localhost:3000",
+    "bench:ssr": "node scripts/bench/ssr-bench.mjs",
+    "changeset": "changeset",
+    "version-packages": "changeset version",
+    "release": "changeset publish",
+    "prepublish:check": "node scripts/verify-release.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "typescript": "^5.4.5"
+  },
+  "dependencies": {
+    "create-evolv-app": "workspace:*"
+  }
+}

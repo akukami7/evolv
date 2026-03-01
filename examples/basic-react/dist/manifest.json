@@ -1,0 +1,276 @@
+{
+  "pages": [
+    {
+      "type": "page",
+      "id": "about/page",
+      "path": "/about",
+      "segments": [
+        {
+          "type": "static",
+          "value": "about"
+        }
+      ],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\about\\page.tsx",
+      "layoutIds": [
+        "layout",
+        "about/layout"
+      ]
+    },
+    {
+      "type": "page",
+      "id": "heavy/page",
+      "path": "/heavy",
+      "segments": [
+        {
+          "type": "static",
+          "value": "heavy"
+        }
+      ],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\heavy\\page.tsx",
+      "layoutIds": [
+        "layout"
+      ],
+      "static": true
+    },
+    {
+      "type": "page",
+      "id": "login/page",
+      "path": "/login",
+      "segments": [
+        {
+          "type": "static",
+          "value": "login"
+        }
+      ],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\login\\page.tsx",
+      "layoutIds": [
+        "layout"
+      ],
+      "static": true
+    },
+    {
+      "type": "page",
+      "id": "profile/page",
+      "path": "/profile",
+      "segments": [
+        {
+          "type": "static",
+          "value": "profile"
+        }
+      ],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\profile\\page.tsx",
+      "layoutIds": [
+        "layout"
+      ]
+    },
+    {
+      "type": "page",
+      "id": "rewritten/page",
+      "path": "/rewritten",
+      "segments": [
+        {
+          "type": "static",
+          "value": "rewritten"
+        }
+      ],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\rewritten\\page.tsx",
+      "layoutIds": [
+        "layout"
+      ],
+      "static": true
+    },
+    {
+      "type": "page",
+      "id": "static/page",
+      "path": "/static",
+      "segments": [
+        {
+          "type": "static",
+          "value": "static"
+        }
+      ],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\static\\page.tsx",
+      "layoutIds": [
+        "layout"
+      ],
+      "static": true,
+      "revalidate": 30
+    },
+    {
+      "type": "page",
+      "id": "blog/[slug]/page",
+      "path": "/blog/:slug",
+      "segments": [
+        {
+          "type": "static",
+          "value": "blog"
+        },
+        {
+          "type": "param",
+          "param": {
+            "name": "slug",
+            "optional": false,
+            "rest": false
+          }
+        }
+      ],
+      "params": [
+        {
+          "name": "slug",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\blog\\[slug]\\page.tsx",
+      "layoutIds": [
+        "layout"
+      ]
+    },
+    {
+      "type": "page",
+      "id": "page",
+      "path": "/",
+      "segments": [],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\page.tsx",
+      "layoutIds": [
+        "layout"
+      ]
+    }
+  ],
+  "apis": [
+    {
+      "type": "api",
+      "id": "api/hello",
+      "path": "/api/hello",
+      "segments": [
+        {
+          "type": "static",
+          "value": "api"
+        },
+        {
+          "type": "static",
+          "value": "hello"
+        }
+      ],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\api\\hello.ts",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE",
+        "HEAD",
+        "OPTIONS"
+      ]
+    },
+    {
+      "type": "api",
+      "id": "api/login",
+      "path": "/api/login",
+      "segments": [
+        {
+          "type": "static",
+          "value": "api"
+        },
+        {
+          "type": "static",
+          "value": "login"
+        }
+      ],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\api\\login.ts",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE",
+        "HEAD",
+        "OPTIONS"
+      ]
+    },
+    {
+      "type": "api",
+      "id": "api/logout",
+      "path": "/api/logout",
+      "segments": [
+        {
+          "type": "static",
+          "value": "api"
+        },
+        {
+          "type": "static",
+          "value": "logout"
+        }
+      ],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\api\\logout.ts",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE",
+        "HEAD",
+        "OPTIONS"
+      ]
+    },
+    {
+      "type": "api",
+      "id": "api/revalidate",
+      "path": "/api/revalidate",
+      "segments": [
+        {
+          "type": "static",
+          "value": "api"
+        },
+        {
+          "type": "static",
+          "value": "revalidate"
+        }
+      ],
+      "params": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\api\\revalidate.ts",
+      "methods": [
+        "GET",
+        "POST",
+        "PUT",
+        "PATCH",
+        "DELETE",
+        "HEAD",
+        "OPTIONS"
+      ]
+    }
+  ],
+  "layouts": [
+    {
+      "type": "layout",
+      "id": "about/layout",
+      "segments": [
+        {
+          "type": "static",
+          "value": "about"
+        }
+      ],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\about\\layout.tsx",
+      "depth": 1
+    },
+    {
+      "type": "layout",
+      "id": "layout",
+      "segments": [],
+      "filePath": "D:\\evolv\\examples\\basic-react\\app\\layout.tsx",
+      "depth": 0
+    }
+  ],
+  "version": "1",
+  "timestamp": 1772363153642
+}

@@ -1,0 +1,29 @@
+{
+  "\u0000D:/evolv/node_modules/.pnpm/react@18.3.1/node_modules/react/cjs/react-jsx-runtime.production.min.js?commonjs-exports": [],
+  "\u0000D:/evolv/node_modules/.pnpm/react@18.3.1/node_modules/react/cjs/react.production.min.js?commonjs-exports": [],
+  "\u0000D:/evolv/node_modules/.pnpm/react@18.3.1/node_modules/react/index.js?commonjs-module": [],
+  "\u0000D:/evolv/node_modules/.pnpm/react@18.3.1/node_modules/react/jsx-runtime.js?commonjs-module": [],
+  "\u0000virtual:evolv-route:about/page": [],
+  "\u0000virtual:evolv-route:blog/[slug]/page": [],
+  "\u0000virtual:evolv-route:heavy/page": [],
+  "\u0000virtual:evolv-route:login/page": [],
+  "\u0000virtual:evolv-route:page": [],
+  "\u0000virtual:evolv-route:profile/page": [],
+  "\u0000virtual:evolv-route:rewritten/page": [],
+  "\u0000virtual:evolv-route:static/page": [],
+  "\u0000vite/preload-helper.js": [],
+  "../../node_modules/.pnpm/react@18.3.1/node_modules/react/cjs/react-jsx-runtime.production.min.js": [],
+  "../../node_modules/.pnpm/react@18.3.1/node_modules/react/cjs/react.production.min.js": [],
+  "../../node_modules/.pnpm/react@18.3.1/node_modules/react/index.js": [],
+  "../../node_modules/.pnpm/react@18.3.1/node_modules/react/jsx-runtime.js": [],
+  "../../packages/adapter-react/dist/client.js": [],
+  "../../packages/adapter-react/dist/island-context.js": [],
+  "../../packages/adapter-react/dist/island.js": [],
+  "app/islands/Counter.tsx": [
+    "/assets/Counter-Cn8urtlD.js"
+  ],
+  "app/islands/ThemeToggle.tsx": [
+    "/assets/ThemeToggle-D9r0n0Cj.js"
+  ],
+  "app/page.tsx": []
+}

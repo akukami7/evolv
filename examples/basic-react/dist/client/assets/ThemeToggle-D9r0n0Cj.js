@@ -1,0 +1,1 @@
+import{r as e,j as r}from"./route_78557c87-BVBiHVO-.js";function o(){const[t,a]=e.useState(!1);return e.useEffect(()=>{document.documentElement.setAttribute("data-theme",t?"dark":"light")},[t]),r.jsx("button",{onClick:()=>a(s=>!s),className:"island-btn theme-toggle",children:t?"☀️ Light":"🌙 Dark"})}export{o as default};

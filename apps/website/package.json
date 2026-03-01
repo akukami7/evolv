@@ -1,0 +1,23 @@
+{
+    "name": "@evolv/website",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "evolv dev",
+        "build": "evolv build",
+        "start": "evolv start"
+    },
+    "dependencies": {
+        "@evolv/react": "workspace:*",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    },
+    "devDependencies": {
+        "@evolv/cli": "workspace:*",
+        "@evolv/core": "workspace:*",
+        "@types/react": "^18.2.0",
+        "@types/react-dom": "^18.2.0",
+        "typescript": "^5.0.0"
+    }
+}
